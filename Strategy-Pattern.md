@@ -4,5 +4,5 @@ Strategy lets the algorithm vary independently from clients that use it**
 _Problem_
 ![](https://i.stack.imgur.com/BKZRI.png)
 
-_Solution
+_Solution_
 ![](https://i.stack.imgur.com/EIsOf.png)
