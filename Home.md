@@ -39,3 +39,16 @@ But programming to an interface/supertype would be:
 Animal animal = new Dog();
 animal.makeSound();
 ````
+
+#### Favor composition over inheritance.
+
+* When you put two classes together like this you’re using composition. Instead of inheriting their behavior, the
+ducks get their behavior by being composed with the right behavior object.
+* It also lets you change behavior at runtime.
+
+#### Strive for loosely coupled designs between objects that interact. 
+* Loosely coupled designs allow us to build flexible OO systems that can handle change because they minimize
+the interdependency between objects.
+
+#### The Open-Close Principle
+* Classes should be open for extension, but closed for modification.
