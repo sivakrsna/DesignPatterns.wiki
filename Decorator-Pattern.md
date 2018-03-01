@@ -10,12 +10,16 @@ decorates to do the rest of the job.
 * Objects can be decorated at any time, so we can decorate objects dynamically at runtime
 with as many decorators as we like.
 
+### Real time Example
+![](https://i.stack.imgur.com/O7pqc.png)
+
+## Example
+
 ![](http://www.dreamincode.net/forums/uploads/monthly_01_2011/post-424574-1296384531607.png)
 
 ![](https://i.stack.imgur.com/cZOOr.png)
 
-### Real time Example
-![](https://i.stack.imgur.com/O7pqc.png)
+
 
 
 ````
