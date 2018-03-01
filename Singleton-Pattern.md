@@ -1,5 +1,5 @@
 **The singleton pattern is a software design pattern that restricts the instantiation of a class to one object.**
-* This is useful when exactly one object is needed to coordinate actions across the system.
+> This is useful when exactly one object is needed to coordinate actions across the system.
 
 **The Singleton Pattern ensures a class has only one instance, and provides a global point of access to it.**
 
