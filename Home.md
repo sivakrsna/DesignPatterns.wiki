@@ -1,4 +1,4 @@
-### Design Patterns
+## Design Patterns
 * A general reusable solution to commonly occurring problem with a given context in software design.
 * Design patterns are solutions to programming problems that automatically implement good design techniques.
 * Someone has already faced the issues you’re facing, solved them, and is willing to show you what the
@@ -10,13 +10,13 @@ best techniques are.
 2. Structural
 3. Behaviour
 
-### Design Principles
+## Design Principles
 
-#### Encapsulate what varies
+### Encapsulate what varies
 **Identify the aspects of your application that vary and separate them from what stays the same.**
 * Take the parts that vary and encapsulate them, so that later you can alter or extend the parts that vary without affecting those that don’t.
 
-#### Program to an interface, not an implementation.
+### Program to an interface, not an implementation.
 **“Program to an interface” really means “Program to a supertype.”**
  
 You can program to an interface, without having to actually use a
@@ -40,15 +40,15 @@ Animal animal = new Dog();
 animal.makeSound();
 ````
 
-#### Favor composition over inheritance.
+### Favor composition over inheritance.
 
 * When you put two classes together like this you’re using composition. Instead of inheriting their behavior, the
 ducks get their behavior by being composed with the right behavior object.
 * It also lets you change behavior at runtime.
 
-#### Strive for loosely coupled designs between objects that interact. 
+### Strive for loosely coupled designs between objects that interact. 
 * Loosely coupled designs allow us to build flexible OO systems that can handle change because they minimize
 the interdependency between objects.
 
-#### The Open-Close Principle
+### The Open-Close Principle
 * Classes should be open for extension, but closed for modification.
