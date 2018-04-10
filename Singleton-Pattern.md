@@ -28,3 +28,9 @@ public class SingletonClazz {
 	}
 }
 ````
+
+### Break Singleton Pattern
+* It can break if the class is Serializable
+* It can break if its 'Clonable`
+* You can break by Reflection (I believe)
+* It can break ff multiple classloaders are loaded the class
