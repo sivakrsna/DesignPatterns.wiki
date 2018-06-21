@@ -140,3 +140,34 @@ closely by two (dyadic). Three arguments (triadic) should be avoided where possi
 
 Arguments are even harder from a testing point of view. Imagine the difficulty of writing all the test cases to ensure that all the various combinations of arguments work
 properly.
+
+**Verbs and Keywords**
+Choosing good names for a function can go a long way toward explaining the intent of
+the function and the order and intent of the arguments.
+For example,
+write(name) is very evocative. Whatever this “name” thing is, it is being “written.” An
+even better name might be writeField(name), which tells us that the “name” thing is a
+“field.”
+This last is an example of the keyword form of a function name. Using this form we
+encode the names of the arguments into the function name. For example, assertEquals
+might be better written as assertExpectedEqualsActual(expected, actual). This strongly
+mitigates the problem of having to remember the ordering of the arguments.
+
+````
+public class UserValidator {
+	private Cryptographer cryptographer;
+	public boolean checkPassword(String userName, String password) {
+		User user = UserGateway.findByName(userName);
+		if (user != User.NULL) {
+			String codedPhrase = user.getPhraseEncodedByPassword();
+			String phrase = cryptographer.decrypt(codedPhrase, password);
+			if ("Valid Password".equals(phrase)) {
+				Session.initialize();
+				return true;
+			}
+		}
+		return false;
+	}
+}
+	
+````
