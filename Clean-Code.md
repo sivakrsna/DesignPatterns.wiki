@@ -26,3 +26,6 @@ list1.add(x);
 if (cell[STATUS_VALUE] == FLAGGED)
 flaggedCells.add(cell);
 ````
+* Programmers must avoid leaving false clues that obscure the meaning of code. We should avoid words whose entrenched meanings vary from our intended meaning. For example, hp, aix, and sco would be poor variable names because they are the names of Unix platforms
+or variants.
+* **Make MeaningfulDistinctions**
