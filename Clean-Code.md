@@ -15,3 +15,13 @@ int elapsedTimeInDays;
 int daysSinceCreation;
 int daysSinceModification;
 ````
+* Choosing names that reveal intent can make it much easier to understand and change code.
+* the zeroth subscript is the location of a status value and that a status value of 4 means “flagged.” Just
+by giving these concepts names we can improve the code considerably
+````
+if (x[0] == 4)
+list1.add(x);
+
+if (cell[STATUS_VALUE] == FLAGGED)
+flaggedCells.add(cell);
+````
