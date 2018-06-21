@@ -1,0 +1,1 @@
+* making it easy to read actually makes it easier to write.
