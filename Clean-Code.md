@@ -40,7 +40,7 @@ private Date modymdhms;
 private final String pszqint = "102";
 /* ... */
 };
-**to**
+to
 class Customer {
 private Date generationTimestamp;
 private Date modificationTimestamp;;
@@ -57,7 +57,7 @@ private final String recordId = "102";
 for (int j=0; j<34; j++) {
    s += (t[j]*4)/5;
 }
-**to**
+to
 int realDaysPerIdealDay = 4;
 const int WORK_DAYS_PER_WEEK = 5;
 int sum = 0;
