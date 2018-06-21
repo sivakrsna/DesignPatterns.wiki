@@ -132,3 +132,11 @@ so on should be one line long. Probably that line should be a function call.
 function, then the function is doing one thing. After all, the reason we write functions is to
 decompose a larger concept (in other words, the name of the function) into a set of steps at
 the next level of abstraction.
+
+#### Function Arguments
+The ideal number of arguments for a function is zero (niladic). Next comes one (monadic), followed
+closely by two (dyadic). Three arguments (triadic) should be avoided where possible. More than three
+(polyadic) requires very special justification—and then shouldn’t be used anyway.
+
+Arguments are even harder from a testing point of view. Imagine the difficulty of writing all the test cases to ensure that all the various combinations of arguments work
+properly.
