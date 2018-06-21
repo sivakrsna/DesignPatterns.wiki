@@ -16,6 +16,7 @@ int daysSinceCreation;
 int daysSinceModification;
 ````
 * Choosing names that reveal intent can make it much easier to understand and change code.
+**Don’t be afraid to make a name long. A long descriptive name is better than a short enigmatic name. A long descriptive name is better than a long descriptive comment.**
 
 👍  the zeroth subscript is the location of a status value and that a status value of 4 means “flagged.” Just
 by giving these concepts names we can improve the code considerably
@@ -118,3 +119,16 @@ In an imaginary application called “Gas Station Deluxe,” it is a bad idea to
 Likewise, say you invented a MailingAddress class in GSD’s accounting module, and you named it GSDAccountAddress. Later, you need a mailing address for your customer contact application. Do you use GSDAccountAddress? Does it sound like the right name? Ten of 17 characters are redundant or irrelevant.
 
 ## Functions
+* The first rule of functions is that they should be small. Functions should not be 100 lines long.
+Functions should hardly ever be 20 lines long.
+
+**Blocks and Indenting**
+This implies that the blocks within if statements, else statements, while statements, and
+so on should be one line long. Probably that line should be a function call.
+
+**FUNCTIONS SHOULD DO ONE THING. THEY SHOULD DO IT WELL.THEY SHOULD DO IT ONLY.**
+
+* If a function does only those steps that are one level below the stated name of the
+function, then the function is doing one thing. After all, the reason we write functions is to
+decompose a larger concept (in other words, the name of the function) into a set of steps at
+the next level of abstraction.
