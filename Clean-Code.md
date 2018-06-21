@@ -10,7 +10,6 @@
 
 ## Meaningful Names
 * Choosing good names takes time but saves more than it takes. So take care with your names and change them when you find better ones.
-``
-int elapsedTimeInDays;
+````int elapsedTimeInDays;
 int daysSinceCreation;
-int daysSinceModification; ``
+int daysSinceModification; ````
