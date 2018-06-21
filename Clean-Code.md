@@ -28,4 +28,23 @@ flaggedCells.add(cell);
 ````
 * Programmers must avoid leaving false clues that obscure the meaning of code. We should avoid words whose entrenched meanings vary from our intended meaning. For example, hp, aix, and sco would be poor variable names because they are the names of Unix platforms
 or variants.
-* **Make MeaningfulDistinctions**
+
+**Make Meaningful Distinctions**
+* Distinguish names in such a way that the reader knows what the differences offer.
+
+**Use Pronounceable Names**
+````
+class DtaRcrd102 {
+private Date genymdhms;
+private Date modymdhms;
+private final String pszqint = "102";
+/* ... */
+};
+**to**
+class Customer {
+private Date generationTimestamp;
+private Date modificationTimestamp;;
+private final String recordId = "102";
+/* ... */
+};
+````
