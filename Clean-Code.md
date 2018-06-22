@@ -203,3 +203,24 @@ would appear that since the invention of the subroutine, innovations in software
 have been an ongoing attempt to eliminate duplication from our source code.**
 
 **Every system is built from a domain-specific language designed by the programmers to describe that system. Functions are the verbs of that language, and classes are the nouns.The art of programming is, and has always been, the art of language design.If you follow the rules herein, your functions will be short, well named, and nicely organized.**
+
+## Comments
+* Clear and expressive code with few comments is far superior to cluttered and complex
+code with lots of comments.
+* Explain Yourself in Code
+````
+// Check to see if the employee is eligible for full benefits
+if ((employee.flags & HOURLY_FLAG) &&
+                     (employee.age > 65))
+Or this?
+if (employee.isEligibleForFullBenefits())
+````
+* Good Comments
+1. Legal Comments
+For example, copyright and authorship statements are necessary and reasonable things to put into a comment at the start of each source file.
+// Copyright (C) 2003,2004,2005 by Object Mentor, Inc. All rights reserved.
+// Released under the terms of the GNU General Public License version 2 or later.
+2. Informative Comments
+It is sometimes useful to provide basic information with a comment. For example, consider this comment that explains the return value of an abstract method:
+// Returns an instance of the Responder being tested.
+protected abstract Responder responderInstance(); 
