@@ -215,32 +215,32 @@ if ((employee.flags & HOURLY_FLAG) &&
 Or this?
 if (employee.isEligibleForFullBenefits())
 ````
-* Good Comments
-1. Legal Comments
+**Good Comments**
+1. **Legal Comments**
 For example, copyright and authorship statements are necessary and reasonable things to put into a comment at the start of each source file.
 // Copyright (C) 2003,2004,2005 by Object Mentor, Inc. All rights reserved.
 // Released under the terms of the GNU General Public License version 2 or later.
-2. Informative Comments
+2. **Informative Comments**
 It is sometimes useful to provide basic information with a comment. For example, consider this comment that explains the return value of an abstract method:
 // Returns an instance of the Responder being tested.
 protected abstract Responder responderInstance(); 
 // format matched kk:mm:ss EEE, MMM dd, yyyy
 Pattern timeMatcher = Pattern.compile("\\d*:\\d*:\\d* \\w*, \\w* \\d*, \\d*");
-3. Explanation of Intent
+3. **Explanation of Intent**
 Sometimes a comment goes beyond just useful information about the implementation and provides the intent behind a decision.
 return 1; // we are greater because we are the right type.
 //This is our best attempt to get a race condition
 //by creating large number of threads.
 for (int i = 0; i < 25000; i++) { ... }
-4. Clarification
-5. TODO Comments
+4. **Clarification**
+5. **TODO Comments**
 //TODO-MdM these are not needed
 // We expect this to go away when we do the checkout model
 protected VersionInfo makeVersion() throws Exception
 {
    return null;
 }
-6. Amplification
+6. **Amplification**
 A comment may be used to amplify the importance of something that may otherwise seem
 inconsequential.
 String listItemContent = match.group(3).trim();
@@ -248,3 +248,37 @@ String listItemContent = match.group(3).trim();
 // spaces that could cause the item to be recognized
 // as another list.
 new ListItemWidget(this, listItemContent, this.level
+
+**Commented-Out Code**
+Few practices are as odious as commenting-out code. Don’t do this!
+InputStreamResponse response = new InputStreamResponse();
+response.setBody(formatter.getResultStream(), formatter.getByteCount());
+// InputStream resultsStream = formatter.getResultStream();
+// StreamReader reader = new StreamReader(resultsStream);
+// response.setContent(reader.read(formatter.getByteCount()));
+Others who see that commented-out code won’t have the courage to delete it. They’ll think
+it is there for a reason and is too important to delete. So commented-out code gathers like
+dregs at the bottom of a bad bottle of wine.
+
+## Formatting
+* Analogy- we want to be impressed with the neatness, consistency, and attention to detail that they perceive.
+
+Code formatting is also important. It is too important to ignore and
+it is too important to treat religiously. Code formatting is about communication, and
+communication is the professional developer’s first order of business.
+
+You should take care that your code is nicely formatted. You should choose a set of
+simple rules that govern the format of your code, and then you should consistently apply
+those rules. If you are working on a team, then the team should agree to a single set of
+formatting rules and all members should comply. It helps to have an automated tool that
+can apply those formatting rules for you.
+
+👍 Instance variables, on the other hand, should be declared at the top of the class.
+👍 Variable Declarations. Variables should be declared as close to their usage as possible.
+
+* we should strive to keep our lines short. The old Hollerith limit of 80 is a bit arbitrary, and I’m not opposed to lines edging out to 100 or even 120. I used to follow the rule that you should never have to scroll to the right. But monitors
+are too wide for that nowadays, and younger programmers can shrink the font so small that they can get 200 characters across the screen. Don’t do that. I personally set my limit
+at 120.
+
+* Indentation - A source file is a hierarchy rather like an outline. To make classes, methods, block  - hierarchy of scopes visible, we indent the lines of source code in proportion to their position in the hiearchy.
+
