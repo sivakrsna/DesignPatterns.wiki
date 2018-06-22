@@ -224,3 +224,27 @@ For example, copyright and authorship statements are necessary and reasonable th
 It is sometimes useful to provide basic information with a comment. For example, consider this comment that explains the return value of an abstract method:
 // Returns an instance of the Responder being tested.
 protected abstract Responder responderInstance(); 
+// format matched kk:mm:ss EEE, MMM dd, yyyy
+Pattern timeMatcher = Pattern.compile("\\d*:\\d*:\\d* \\w*, \\w* \\d*, \\d*");
+3. Explanation of Intent
+Sometimes a comment goes beyond just useful information about the implementation and provides the intent behind a decision.
+return 1; // we are greater because we are the right type.
+//This is our best attempt to get a race condition
+//by creating large number of threads.
+for (int i = 0; i < 25000; i++) { ... }
+4. Clarification
+5. TODO Comments
+//TODO-MdM these are not needed
+// We expect this to go away when we do the checkout model
+protected VersionInfo makeVersion() throws Exception
+{
+   return null;
+}
+6. Amplification
+A comment may be used to amplify the importance of something that may otherwise seem
+inconsequential.
+String listItemContent = match.group(3).trim();
+// the trim is real important. It removes the starting
+// spaces that could cause the item to be recognized
+// as another list.
+new ListItemWidget(this, listItemContent, this.level
