@@ -171,3 +171,33 @@ public class UserValidator {
 }
 	
 ````
+we might also can rename the function checkPasswordAndInitializeSession,
+
+**Extract Try/Catch Blocks**
+````
+public void delete(Page page) {
+try {
+deletePageAndAllReferences(page);
+}
+catch (Exception e) {
+logError(e);
+}
+}
+private void deletePageAndAllReferences(Page page) throws Exception {
+deletePage(page);
+registry.deleteReference(page.name);
+configKeys.deleteKey(page.name.makeKey());
+}
+private void logError(Exception e) {
+logger.log(e.getMessage());
+}
+````
+* Prefer Exceptions to Returning Error Codes
+
+**Duplication may be the root of all evil in software. Many principles and practices have
+been created for the purpose of controlling or eliminating it.Consider also
+how object-oriented programming serves to concentrate code into base classes that would
+otherwise be redundant. Structured programming, Aspect Oriented Programming, Component
+Oriented Programming, are all, in part, strategies for eliminating duplication. It
+would appear that since the invention of the subroutine, innovations in software development
+have been an ongoing attempt to eliminate duplication from our source code.**
