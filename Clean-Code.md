@@ -175,22 +175,22 @@ we might also can rename the function checkPasswordAndInitializeSession,
 
 **Extract Try/Catch Blocks**
 ````
-public void delete(Page page) {
-try {
-deletePageAndAllReferences(page);
-}
-catch (Exception e) {
-logError(e);
-}
-}
-private void deletePageAndAllReferences(Page page) throws Exception {
-deletePage(page);
-registry.deleteReference(page.name);
-configKeys.deleteKey(page.name.makeKey());
-}
-private void logError(Exception e) {
-logger.log(e.getMessage());
-}
+	public void delete(Page page) {
+		try {
+			deletePageAndAllReferences(page);
+		}
+		catch (Exception e) {
+			logError(e);
+		}
+	}
+	private void deletePageAndAllReferences(Page page) throws Exception {
+		deletePage(page);
+		registry.deleteReference(page.name);
+		configKeys.deleteKey(page.name.makeKey());
+	}
+	private void logError(Exception e) {
+		logger.log(e.getMessage());
+	}
 ````
 * Prefer Exceptions to Returning Error Codes
 
@@ -201,3 +201,5 @@ otherwise be redundant. Structured programming, Aspect Oriented Programming, Com
 Oriented Programming, are all, in part, strategies for eliminating duplication. It
 would appear that since the invention of the subroutine, innovations in software development
 have been an ongoing attempt to eliminate duplication from our source code.**
+
+**Every system is built from a domain-specific language designed by the programmers to describe that system. Functions are the verbs of that language, and classes are the nouns.The art of programming is, and has always been, the art of language design.If you follow the rules herein, your functions will be short, well named, and nicely organized.**
